@@ -1,0 +1,6 @@
+{
+  "name": "شباهنگ // SHABAHANG",
+  "description": "Zero-backend, 24/7 time-synced multi-channel Persian poetry live radio in an authentic Persian Maximalist illuminated manuscript aesthetic, engineered by keyxerxes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
