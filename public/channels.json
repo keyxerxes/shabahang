@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAtUtc": "2026-12-28T10:51:24.149Z",
+  "generatedAtUtc": "2026-12-29T10:26:23.095Z",
   "chimeDurationMs": 2000,
   "fadeOutDurationMs": 1500,
   "preloadLeadMs": 20000,
@@ -2678,25 +2678,25 @@
               "order": 0,
               "coupletIndex": 0,
               "position": 0,
-              "text": "ببندم شال و می‌پوشم قدک را"
+              "text": "ببندُم شال و می‌پوشُم قدک را"
             },
             {
               "order": 1,
               "coupletIndex": 0,
               "position": 1,
-              "text": "بنازم گردش چرخ و فلک را"
+              "text": "بنازُم گردش چرخ و فلک را"
             },
             {
               "order": 2,
               "coupletIndex": 1,
               "position": 0,
-              "text": "بگردم آب دریاها سراسر"
+              "text": "بگردُم آب دریاها سراسر"
             },
             {
               "order": 3,
               "coupletIndex": 1,
               "position": 1,
-              "text": "بشویم هر دو دست بی‌نمک را"
+              "text": "بشویُم هر دو دست بی‌نمک را"
             }
           ],
           "syncArray": [
@@ -2734,13 +2734,13 @@
               "order": 0,
               "coupletIndex": 0,
               "position": 0,
-              "text": "تن محنت‌کشی دیرم خدایا"
+              "text": "تن محنت‌کشی دیرُم خدایا"
             },
             {
               "order": 1,
               "coupletIndex": 0,
               "position": 1,
-              "text": "دل با غم خوشی دیرم خدایا"
+              "text": "دل با غم خوشی دیرُم خدایا"
             },
             {
               "order": 2,
@@ -2752,7 +2752,7 @@
               "order": 3,
               "coupletIndex": 1,
               "position": 1,
-              "text": "به سینه آتشی دیرم خدایا"
+              "text": "به سینه آتشی دیرُم خدایا"
             }
           ],
           "syncArray": [
